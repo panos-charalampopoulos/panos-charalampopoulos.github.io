@@ -229,6 +229,11 @@ a:hover {
   margin-right: auto;
 }
 
+/* Outreach page: extend further right so the event photos can be bigger */
+#outreach-main {
+  max-width: 1600px;
+}
+
 section {
   margin-bottom: 48px;
   scroll-margin-top: 24px;
